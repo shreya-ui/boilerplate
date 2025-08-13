@@ -1,6 +1,7 @@
 import { MemoryRouter as Router, Routes, Route } from 'react-router-dom';
 import icon from '../../assets/icon.svg';
 import './App.css';
+import MeasurementTool from './MeasurementTool';
 
 function Hello() {
   return (
@@ -45,6 +46,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Hello />} />
       </Routes>
+      <MeasurementTool />
     </Router>
   );
 }

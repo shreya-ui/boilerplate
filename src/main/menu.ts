@@ -124,6 +124,13 @@ export default class MenuBuilder {
             this.mainWindow.webContents.toggleDevTools();
           },
         },
+        {
+          label: 'Measure Everything Extension',
+          accelerator: 'Alt+Command+M',
+          click: () => {
+            this.mainWindow.webContents.send('accaohnljoiaebphephigghihhpeknff');
+          },
+        },
       ],
     };
     const subMenuViewProd: MenuItemConstructorOptions = {
